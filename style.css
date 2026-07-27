@@ -58,14 +58,34 @@ p{
     width: 400px;
 }
 
-.texto{
-    width: 700px;
-}
+
 
 .botao{
     display: flex;
     flex-direction: column;
+    background-color: tomato;
+    gap: 60px;
+    margin-top: 50px;
 }
+
+.botao button  {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background-color: #3347B0;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 16px 24px;
+    font-size: 28px;
+    font-weight: 700;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+    width: 100%;
+}
+
+
 
 footer{
     background-color: #3347B0;
@@ -130,9 +150,3 @@ footer{
     font-size: 30px;
 }
 
-.redes{
-    display: flex;
-    margin-left: 2100px;
-    margin-top: -85px;
-    gap: 30px; 
-}
