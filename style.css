@@ -165,3 +165,165 @@ footer{
     display: flex;
     gap: 30px;
 }
+
+/* ==================== RESPONSIVO ==================== */
+
+@media (max-width: 768px) {
+
+    body {
+        height: auto;
+        min-height: 100vh;
+    }
+
+    /* ---- header ---- */
+
+    header {
+        height: auto;
+        padding: 15px 20px;
+        justify-content: space-between;
+    }
+
+    .logo {
+        width: 120px;
+        margin-left: 0;
+    }
+
+    .logo img,
+    .sair img {
+        width: 100%;
+        height: auto;
+    }
+
+    .sair {
+        width: 24px;
+    }
+
+    /* ---- home ---- */
+
+    main {
+        padding: 20px;
+        align-items: flex-start;
+    }
+
+    .pai {
+        flex-direction: column;
+        align-items: center;
+        margin: 20px 0 0 0;
+        gap: 30px;
+        width: 100%;
+    }
+
+    .titulo {
+        width: 100%;
+        height: auto;
+        text-align: center;
+    }
+
+    .titulo img.texto {
+        width: 90%;
+        height: auto;
+    }
+
+    .pc {
+        display: none;
+    }
+
+    .imagem-central {
+        margin-left: 0;
+    }
+
+    .imagem-central img {
+        width: 220px;
+    }
+
+    .botao {
+        margin-top: 0;
+        margin-left: 0;
+        width: 100%;
+        gap: 25px;
+    }
+
+    .botao button {
+        padding: 30px 20px;
+        font-size: 20px;
+        box-shadow: 6px 6px 4px rgb(58, 58, 58);
+    }
+
+    /* ---- página curso (turma) ---- */
+
+    .pagina-turma {
+        padding: 20px;
+    }
+
+    .pagina-turma h1 {
+        font-size: 20px;
+    }
+
+    .grade-alunos {
+        grid-template-columns: 1fr;
+    }
+
+    .aluno-card {
+        flex-direction: row;
+        justify-content: flex-start;
+        text-align: left;
+        padding: 12px 15px;
+    }
+
+    /* ---- página aluno ---- */
+
+    .pagina-aluno {
+        padding: 20px;
+    }
+
+    .perfil-topo {
+        margin: 15px 0 30px;
+    }
+
+    .avatar-grande {
+        width: 100px;
+        height: 100px;
+        font-size: 30px;
+    }
+
+    .grafico-notas {
+        gap: 12px;
+        padding: 0 10px;
+        overflow-x: auto;
+    }
+
+    .barra {
+        width: 40px;
+        flex-shrink: 0;
+    }
+
+    /* ---- footer ---- */
+
+    footer {
+        height: auto;
+        padding: 20px;
+        position: relative;
+    }
+
+    .icone {
+        display: none;
+    }
+
+    .contatos {
+        margin: 0 0 20px 0;
+        font-size: 14px;
+        gap: 8px;
+    }
+
+    .copyright p {
+        position: static;
+        margin-top: 20px;
+        font-size: 14px;
+    }
+
+    .social {
+        width: 100%;
+        margin: 15px 0 0 0;
+        justify-content: center;
+    }
+}

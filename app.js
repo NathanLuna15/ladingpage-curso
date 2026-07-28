@@ -1,8 +1,8 @@
 'use strict'
 
 import { criarHome } from './pages/home.js'
-// import { criarCurso } from './pages/curso.js'
-// import { criarAluno } from './pages/aluno.js'
+import { criarCurso } from './pages/curso.js'
+import { criarAluno } from './pages/aluno.js'
 
 const paginas = {
     home: {
