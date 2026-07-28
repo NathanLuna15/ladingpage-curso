@@ -39,8 +39,11 @@ main {
 }
 
 .titulo{
-    font-size: 30px;
+    width: 450px;
+    height: 130px;
 }
+
+
 
 .pc{
     width: 600px;
@@ -55,17 +58,21 @@ p{
 }
 
 .imagem-central img{
+
     width: 400px;
+    
 }
 
-
+.imagem-central{
+    margin-left: 200px;
+}
 
 .botao{
     display: flex;
     flex-direction: column;
-    background-color: tomato;
-    gap: 60px;
-    margin-top: 50px;
+    gap: 70px;
+    margin-top: 60px;
+    margin-left: 200px;
 }
 
 .botao button  {
@@ -76,13 +83,14 @@ p{
     color: white;
     border: none;
     border-radius: 12px;
-    padding: 16px 24px;
+    padding: 90px 160px;
     font-size: 28px;
     font-weight: 700;
     font-family: inherit;
     cursor: pointer;
     transition: background-color 0.2s ease, transform 0.2s ease;
     width: 100%;
+    box-shadow: 12px 12px 6px rgb(58, 58, 58);
 }
 
 
@@ -150,3 +158,10 @@ footer{
     font-size: 30px;
 }
 
+.social{
+    width: 550px;
+    margin-left: auto;
+    margin-top: -90px;
+    display: flex;
+    gap: 30px;
+}
