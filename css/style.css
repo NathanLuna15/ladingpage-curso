@@ -129,9 +129,6 @@ footer{
 
 .contatos p {
     color: white;
-}
-.contatos p {
-    color: white;
     gap: 50px, 50px, 50px, ;
 
 }
@@ -165,6 +162,7 @@ footer{
     display: flex;
     gap: 30px;
 }
+
 
 /* ==================== RESPONSIVO ==================== */
 
